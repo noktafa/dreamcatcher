@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a1a"/>
+      <stop offset="50%" style="stop-color:#1a1a3e"/>
+      <stop offset="100%" style="stop-color:#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#06d6a0"/>
+      <stop offset="50%" style="stop-color:#118ab2"/>
+      <stop offset="100%" style="stop-color:#073b4c"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06d6a0"/>
+      <stop offset="100%" style="stop-color:#118ab2"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="200" rx="16" fill="url(#bgGrad)"/>
+  <!-- Dreamcatcher web pattern -->
+  <circle cx="120" cy="100" r="50" fill="none" stroke="#06d6a0" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="120" cy="100" r="35" fill="none" stroke="#118ab2" stroke-width="1" opacity="0.3"/>
+  <circle cx="120" cy="100" r="20" fill="none" stroke="#06d6a0" stroke-width="0.8" opacity="0.25"/>
+  <circle cx="120" cy="100" r="6" fill="#06d6a0" opacity="0.6" filter="url(#glow)"/>
+  <!-- Web threads -->
+  <line x1="120" y1="50" x2="120" y2="150" stroke="#118ab2" stroke-width="0.6" opacity="0.3"/>
+  <line x1="70" y1="100" x2="170" y2="100" stroke="#118ab2" stroke-width="0.6" opacity="0.3"/>
+  <line x1="84" y1="64" x2="156" y2="136" stroke="#118ab2" stroke-width="0.6" opacity="0.3"/>
+  <line x1="156" y1="64" x2="84" y2="136" stroke="#118ab2" stroke-width="0.6" opacity="0.3"/>
+  <!-- Intersection dots on web -->
+  <circle cx="120" cy="65" r="2.5" fill="#06d6a0" opacity="0.5"/>
+  <circle cx="120" cy="135" r="2.5" fill="#06d6a0" opacity="0.5"/>
+  <circle cx="85" cy="100" r="2.5" fill="#118ab2" opacity="0.5"/>
+  <circle cx="155" cy="100" r="2.5" fill="#118ab2" opacity="0.5"/>
+  <circle cx="95" cy="74" r="2" fill="#06d6a0" opacity="0.4"/>
+  <circle cx="145" cy="74" r="2" fill="#06d6a0" opacity="0.4"/>
+  <circle cx="95" cy="126" r="2" fill="#118ab2" opacity="0.4"/>
+  <circle cx="145" cy="126" r="2" fill="#118ab2" opacity="0.4"/>
+  <!-- Feathers (small lines hanging from bottom) -->
+  <line x1="100" y1="150" x2="95" y2="175" stroke="#06d6a0" stroke-width="1" opacity="0.3"/>
+  <line x1="120" y1="150" x2="120" y2="180" stroke="#118ab2" stroke-width="1" opacity="0.35"/>
+  <line x1="140" y1="150" x2="145" y2="175" stroke="#06d6a0" stroke-width="1" opacity="0.3"/>
+  <circle cx="95" cy="177" r="1.5" fill="#06d6a0" opacity="0.4"/>
+  <circle cx="120" cy="182" r="1.5" fill="#118ab2" opacity="0.4"/>
+  <circle cx="145" cy="177" r="1.5" fill="#06d6a0" opacity="0.4"/>
+  <!-- Main text -->
+  <text x="210" y="108" font-family="'Segoe UI', system-ui, sans-serif" font-size="60" font-weight="300" fill="url(#textGrad)" letter-spacing="5" filter="url(#glow)">dreamcatcher</text>
+  <!-- Subtitle -->
+  <text x="215" y="138" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#5e7b8a" letter-spacing="4">INFRASTRUCTURE TEST SUITE</text>
+  <line x1="215" y1="148" x2="500" y2="148" stroke="url(#ringGrad)" stroke-width="1" opacity="0.4"/>
+</svg>
